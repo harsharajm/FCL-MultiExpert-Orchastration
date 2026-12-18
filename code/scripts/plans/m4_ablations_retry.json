@@ -1,0 +1,88 @@
+[
+  {
+    "args": [
+      "--method",
+      "GossipMultiFCL",
+      "--gossip_mode",
+      "evidence",
+      "--topology",
+      "complete",
+      "--gossip_fanout",
+      "2",
+      "--gossip_steps",
+      "1",
+      "--gossip_g_bg",
+      "1",
+      "--consensus_max_steps",
+      "0",
+      "--feature_cache",
+      "1",
+      "--seed",
+      "42"
+    ],
+    "job_name": "G3_g1_H3off_s42"
+  },
+  {
+    "args": [
+      "--method",
+      "GossipMultiFCL",
+      "--gossip_mode",
+      "evidence",
+      "--topology",
+      "complete",
+      "--gossip_fanout",
+      "2",
+      "--gossip_steps",
+      "1",
+      "--gossip_g_bg",
+      "0",
+      "--consensus_max_steps",
+      "50",
+      "--feature_cache",
+      "1",
+      "--seed",
+      "42"
+    ],
+    "job_name": "G3_g1_H4bg0_s42"
+  },
+  {
+    "args": [
+      "--method",
+      "GossipMultiFCL",
+      "--gossip_mode",
+      "evidence",
+      "--topology",
+      "complete",
+      "--gossip_fanout",
+      "2",
+      "--gossip_steps",
+      "2",
+      "--gossip_g_bg",
+      "1",
+      "--feature_cache",
+      "1",
+      "--seed",
+      "42"
+    ]
+  },
+  {
+    "args": [
+      "--method",
+      "GossipMultiFCL",
+      "--gossip_mode",
+      "evidence",
+      "--topology",
+      "complete",
+      "--gossip_fanout",
+      "2",
+      "--gossip_steps",
+      "10",
+      "--gossip_g_bg",
+      "1",
+      "--feature_cache",
+      "1",
+      "--seed",
+      "42"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+[
+  {"args": ["--method", "GossipMultiFCL", "--gossip_mode", "evidence", "--topology", "complete", "--gossip_fanout", "2", "--gossip_steps", "2", "--gossip_g_bg", "1", "--feature_cache", "1", "--seed", "1"]},
+  {"args": ["--method", "GossipMultiFCL", "--gossip_mode", "evidence", "--topology", "complete", "--gossip_fanout", "2", "--gossip_steps", "2", "--gossip_g_bg", "1", "--feature_cache", "1", "--seed", "7"]}
+]

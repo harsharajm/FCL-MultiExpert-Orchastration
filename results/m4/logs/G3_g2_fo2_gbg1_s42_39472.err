@@ -1,0 +1,48 @@
+/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/huggingface_hub/file_download.py:949: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/u/student/2025/cs25mtech11011/RL_m0/main.py", line 30, in <module>
+    build_method(args).run()
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/MultiFCL.py", line 68, in run
+    self._run()
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/MultiFCL.py", line 81, in _run
+    self.train_task(task_index, round_index)
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/GossipMultiFCL.py", line 95, in train_task
+    self._train_task_evidence(task_index, round_index)
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/GossipMultiFCL.py", line 183, in _train_task_evidence
+    self.train_client(task_index, round_index, i)
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/MultiFCL.py", line 504, in train_client
+    multi_features = self.multi_features(images)
+  File "/u/student/2025/cs25mtech11011/RL_m0/methods_clip/MultiFCL.py", line 376, in multi_features
+    return self.model.forward_multi_features(x)
+  File "/u/student/2025/cs25mtech11011/RL_m0/models/clip.py", line 268, in forward_multi_features
+    out = self.network(x, output_hidden_states=True)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/models/clip/modeling_clip.py", line 925, in forward
+    return self.vision_model(
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/models/clip/modeling_clip.py", line 852, in forward
+    encoder_outputs = self.encoder(
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/models/clip/modeling_clip.py", line 638, in forward
+    layer_outputs = encoder_layer(
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/models/clip/modeling_clip.py", line 390, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/RL_m0/models/clip.py", line 59, in forward
+    mlp = self.mlp(x)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/models/clip/modeling_clip.py", line 346, in forward
+    hidden_states = self.activation_fn(hidden_states)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1194, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/u/student/2025/cs25mtech11011/.conda/envs/learn/lib/python3.10/site-packages/transformers/activations.py", line 97, in forward
+    return input * torch.sigmoid(1.702 * input)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 68.00 MiB (GPU 0; 31.74 GiB total capacity; 1.71 GiB already allocated; 61.88 MiB free; 1.80 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
